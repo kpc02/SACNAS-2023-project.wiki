@@ -1,7 +1,7 @@
 ## Overview
 
 The SACNAS-2023-project repository is designed to calibrate PAR data using a satellite model and depth integrated model for the Gradients 4 cruise and all cruises SeaFlow has participated in. The current scripts and notebooks can be run independently for specific processing that are described below:
-* Sensor Calibration
+* [Sensor Calibration](https://github.com/kpc02/SACNAS-2023-project/wiki/Sensor-Calibration)
 * Calculating Sun Angle
 * Depth Integrated Model
 
