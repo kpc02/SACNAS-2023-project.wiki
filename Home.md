@@ -7,7 +7,7 @@ The SACNAS-2023-project repository is designed to calibrate PAR data using a sat
 
 To open the jupyter notebooks, it is recommended to use another virtual environment with jupyter and nb_conda_kernels installed, then choose the SACNAS_env.yml environment.
 
-### Instructions to create a jupyter environment:
+#### Instructions to create a jupyter environment:
 ``` 
 conda env create -n jupyter jupyter
 conda activate jupyter
